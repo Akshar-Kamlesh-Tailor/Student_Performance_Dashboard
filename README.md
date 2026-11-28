@@ -171,8 +171,7 @@ Practical Exam/
 
 ## 👤 Author
 
-**Akshar**
-Red & White Skill Education – Power BI Practical Exam
+**Akshar Tailor**
 
 ---
 
